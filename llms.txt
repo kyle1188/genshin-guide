@@ -194,7 +194,8 @@ Which set to farm, which weapon to use, and how refinement scales.
 - [best-weapons-guide](https://genshin-guide-one-five.vercel.app/guides/best-weapons-guide-en.html): 5-star weapon tier list, signature and free-pool comparison
 - [best-f2p-weapons](https://genshin-guide-one-five.vercel.app/guides/best-f2p-weapons-en.html): Craftable, Battle Pass and event 4-star picks
 
-## Farming, resin and resources （采集、树脂与资源）
+## Farming, resin and resources
+- [encounter-points-guide](https://genshin-guide-one-five.vercel.app/guides/encounter-points-guide-en.html): Encounter Points: skip Daily Commissions with chests, Oculi and story clears; Long-Term points convert back at 30 resin each, wiped every major version （采集、树脂与资源）
 
 Respawn timers, drop tables and route planning.
 
