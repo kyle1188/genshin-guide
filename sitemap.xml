@@ -3481,4 +3481,20 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://genshin-guide-one-five.vercel.app/guides/encounter-points-guide.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://genshin-guide-one-five.vercel.app/guides/encounter-points-guide-en.html" />
   </url>
+  <url>
+    <loc>https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank-en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank-en.html" />
+  </url>
+  <url>
+    <loc>https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank-en.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank-en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank-en.html" />
+  </url>
 </urlset>

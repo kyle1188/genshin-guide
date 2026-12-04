@@ -143,7 +143,8 @@ Pity math, banner rules, and whether each paid product is worth the money.
 - [signature-weapon-worth](https://genshin-guide-one-five.vercel.app/guides/signature-weapon-worth-en.html): Is a signature weapon worth pulling — R1 to R5 refinement value, 4-star fallback thresholds and a pull decision table
 - [pull-cost-guide](https://genshin-guide-one-five.vercel.app/guides/pull-cost-guide-en.html): How much real money a constellation actually costs — full C0-to-C6 and R1-to-R5 Primogem/USD cost matrix, F2P-to-whale monthly payback schedules, and a "should you spend it" decision table (the spending cluster hub)
 
-## Elemental reactions and damage types （元素反应与伤害类型）
+## Elemental reactions and damage types
+- [elemental-reaction-rank](https://genshin-guide-one-five.vercel.app/guides/elemental-reaction-rank-en.html): all 13 reactions ranked by multiplier (Vaporize/Melt 2.0, Shatter/Hyperbloom/Burgeon 3.0), Amplifying vs Transformative, and which reaction fits your main DPS with EM build formulas （元素反应与伤害类型）
 
 Coefficients, aura rules and team templates for every reaction family.
 
