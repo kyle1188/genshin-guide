@@ -225,6 +225,7 @@ Respawn timers, drop tables and route planning.
 Quest unlock chains, exploration completion and account planning.
 
 - [archon-quest-guide](https://genshin-guide-one-five.vercel.app/guides/archon-quest-guide-en.html): Full Archon Quest chapter order, AR requirements and unlocks
+- [seven-nations-guide](https://genshin-guide-one-five.vercel.app/guides/seven-nations-guide-en.html): All seven nations and archons in one table — archon true name + title, vessel, ideal, element, ruling body and real-world cultural origin (Mondstadt=Germanic, Liyue=ancient China, Inazuma=Edo Japan, Sumeru=Middle East, Fontaine=Western Europe, Natlan=pre-Columbian Americas, Snezhnaya=Soviet), plus unlock order and succession lore （七国七神设定）
 - [world-quest-guide](https://genshin-guide-one-five.vercel.app/guides/world-quest-guide-en.html): World quest triggers, counts per region and the best reward chains
 - [hangout-guide](https://genshin-guide-one-five.vercel.app/guides/hangout-guide-en.html): Hangout unlock, Story Key costs and all endings
 - [new-player-roadmap](https://genshin-guide-one-five.vercel.app/guides/new-player-roadmap-en.html): First 30 days to AR45: what to do each week
