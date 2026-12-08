@@ -67,7 +67,28 @@ a{color:#b9a8ff}
 </div>
 <div class="container">
 <h1>原神防御与抗性机制详解：为什么你的伤害被吃掉一半</h1>
-<p>很多人花一周刷圣遗物拉双暴，却发现伤害没长多少——因为真正吃伤害的是<strong>防御与抗性</strong>这两个你从来不看的数字。这篇讲清两个乘区的公式、减防与减抗的来源、上限与怪物基础抗性，以及配队时该选哪一个。</p>
+<p><strong>同一套队伍、同一个敌人讲到底：你的 90 级主 C 打一只 90 级 Boss，Boss 约有 950 防御。</strong>你刷了一周圣遗物、把双暴拉高了，屏幕上的数字却几乎没动。问题不在双暴——真正吃伤害的是一个隐藏乘区，在暴击还没结算之前就已经砍掉了大头。这篇就跟着这同一记 90 级打 90 级的攻击，先过防御、再过抗性，最后落到「该带哪种减益」。</p>
+<section style="margin:0 0 26px">
+<h2 style="font-size:17px;margin:18px 0 8px">1 · 你卡住的那一刻</h2>
+<p style="margin:8px 0"><strong>盯住同一记攻击：90 级主 C、90 级 Boss、无减防无减抗。</strong>打这个 Boss，你只剩下约 <strong>16.7%</strong> 的原始伤害。在一记已经掉了 83% 的攻击上继续堆暴击，肉眼几乎看不到变化。看懂损失发生在哪，解法就从「继续刷」变成「带对减益」。</p>
+<h2 style="font-size:17px;margin:18px 0 8px">2 · 多数攻略说错的 vs 系统实际做的</h2>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:12px 0;font-size:14px">
+<tr><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">常见说法 ✗</th><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">系统实际行为 ✓</th></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">「敌人防御是固定的 5000 / 2500。」</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">敌人防御 ≈ 5 × 等级 + 500，所以 90 级 Boss 约 950 防御。</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">「减防可以无限叠。」</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">减防硬上限 90%，超过上限的部分完全无效。</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">「减抗 40% 就是多打 40% 伤害。」</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">抗性低于 0 时只算一半，−40% 实际约等于多打 27.8%。</td></tr>
+</table></div>
+<h2 style="font-size:17px;margin:18px 0 8px">3 · 数字先摆出来</h2>
+<p style="margin:8px 0"><strong>还是这一记 90 级攻击，决定它的是两个乘区：</strong></p>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:12px 0;font-size:14px">
+<tr><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">数值</th><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">对这一击意味着什么</th></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">~950 DEF</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">90 级敌人防御（5 × 等级 + 500）。</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">16.7%</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">同级、无减益时保留的伤害比例。</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">90%</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">减防硬上限，堆过头全浪费。</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">−40%</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">翠绿之影四件套，全游戏最重要的一条减抗。</td></tr>
+</table></div>
+<p style="margin:8px 0;font-size:14px;color:var(--txt-mute)">以上数字均取自下文完整指南的公式与上限。90 级打 90 级这一击会贯穿每一节。</p>
+</section>
 <div class="quick"><ul><li><strong>防御乘区怎么算？</strong> （角色等级+100）÷（角色等级+100 + （敌人等级+100）×（1−减防）×（1−无视防御））。</li><li><strong>同等级下打多少折？</strong> 对同等级敌人，无减防时只有约 <strong>16.7%</strong>的伤害系数（Lv90 敌人 DEF 约 950）。</li><li><strong>减防上限？</strong> 硬上限 <strong>90%</strong>，堆再多也不多算。</li><li><strong>抗性怎么算？</strong> 三层：RES<0 时 1−RES/2；0≤RES<75% 时 1−RES；RES≥75% 时 1÷（4×RES+1）。</li><li><strong>减抗越多越好吗？</strong> 负值区只按<strong>一半</strong>效果算，例如 10% 物抗遇上超导−40%，最终只提升约 27.8% 伤害。</li></ul></div>
 <div style="margin:0 0 22px;padding:14px 18px;background:rgba(218,112,214,.08);border:1px solid rgba(218,112,214,.3);border-left:4px solid var(--accent);border-radius:10px;font-size:14px;line-height:1.8">⚠️ <strong>直答：敌人防御怎么算</strong><br>敌人 DEF ≈ <strong>5 × 等级 + 500</strong>，所以 Lv90 Boss 约 <strong>950 DEF</strong>（不是「敌人 5000 / Boss 2500」那种常数）。减防（DEF shred）<strong>硬上限 90%</strong>，堆再多也不生效。</div>
 <h2>防御乘区：你的伤害先被砍掉八成</h2>

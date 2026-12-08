@@ -67,7 +67,28 @@ a{color:#b9a8ff}
 </div>
 <div class="container">
 <h1>Genshin Defense & Resistance Guide: Why Half Your Damage Disappears</h1>
-<p>Plenty of players reroll artifacts for a week and barely gain damage, because the real tax is hidden in <strong>DEF and RES</strong>, two numbers the game never shows you. This guide covers both multipliers, the sources and caps of shred, enemy base resistances, and which shred to pick for your team.</p>
+<p><strong>One team, one enemy, all the way through: your Lv90 carry against a Lv90 boss with roughly 950 DEF.</strong> You rerolled artifacts for a week, raised crit damage, and the number on screen barely moved. The reason is not your crit ratio. It is a hidden multiplier that removes most of your damage before crit is even applied. This guide follows that same Lv90-vs-Lv90 hit through DEF, then RES, and ends on which shred actually moves it.</p>
+<section style="margin:0 0 26px">
+<h2 style="font-size:17px;margin:18px 0 8px">1 · The moment you are stuck</h2>
+<p style="margin:8px 0"><strong>Keep the same hit in view: Lv90 carry, Lv90 boss, no shred, no debuff.</strong> Against that boss you keep only about <strong>16.7%</strong> of your raw damage. Rerolling for more crit on a hit that already loses 83% does almost nothing visible. Once you see where the loss happens, the fix stops being "farm harder" and becomes "bring the right shred".</p>
+<h2 style="font-size:17px;margin:18px 0 8px">2 · What most guides get wrong vs. what actually happens</h2>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:12px 0;font-size:14px">
+<tr><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">Common claim ✗</th><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">What the system does ✓</th></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">"Enemies have a fixed 5000 or 2500 DEF."</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">Enemy DEF ≈ 5 × level + 500, so a Lv90 boss has roughly 950 DEF.</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">"Stack DEF shred without limit."</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">DEF shred is hard-capped at 90%; anything past the cap does nothing.</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">"−40% resistance means 40% more damage."</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">Below zero RES counts at half value, so −40% ends up near 27.8% more damage.</td></tr>
+</table></div>
+<h2 style="font-size:17px;margin:18px 0 8px">3 · The numbers, up front</h2>
+<p style="margin:8px 0"><strong>The same Lv90 hit, with the two multipliers that decide it:</strong></p>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:12px 0;font-size:14px">
+<tr><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">Value</th><th style="padding:9px 12px;text-align:left;border-bottom:2px solid var(--gold);color:var(--gold)">What it means for this hit</th></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">~950 DEF</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">Enemy DEF at Lv90 (5 × level + 500).</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">16.7%</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">Damage kept against an equal-level enemy with no shred.</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">90%</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">Hard cap on DEF shred; stacking past it is wasted.</td></tr>
+<tr><td style="padding:9px 12px;border-bottom:1px solid var(--line)">−40%</td><td style="padding:9px 12px;border-bottom:1px solid var(--line)">Viridescent Venerer 4pc, the single most important RES shred.</td></tr>
+</table></div>
+<p style="margin:8px 0;font-size:14px;color:var(--txt-mute)">All figures are the formulas and caps used in the full guide below. The Lv90-vs-Lv90 hit is carried through every section.</p>
+</section>
 <div style="margin:0 0 22px;padding:14px 18px;background:rgba(90,169,255,.08);border:1px solid rgba(90,169,255,.3);border-left:4px solid #5aa9ff;border-radius:10px;font-size:14px;line-height:1.8">⚠️ <strong>Direct answer: how enemy DEF is computed</strong><br>Enemy DEF ≈ <strong>5 × level + 500</strong>, so a Lv90 boss has roughly <strong>950 DEF</strong> (not some flat '5000 / 2500' constant). DEF shred is hard-capped at <strong>90%</strong>; stacking past the cap does nothing.</div>
 <h2>What Does DEF Do in Genshin Impact?</h2>
 <p>DEF is the hidden tax on every hit: the damage you deal is raw damage multiplied by a <strong>DEF multiplier</strong> that is built from both characters' levels. At Lv90 against a Lv90 enemy you keep only about <strong>16.7%</strong> of your damage, and no amount of DEF on your own character offsets an enemy's DEF. You beat it with <strong>DEF shred</strong> (hard cap 90%), DEF ignore, or resistance shred - all covered below.</p>
