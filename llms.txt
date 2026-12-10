@@ -332,6 +332,13 @@ Tier lists and role recommendations. These reflect the site's own analysis, not 
 - [Tools and calculators](https://genshin-guide-one-five.vercel.app/tools/calculators.html): damage, artifact scoring and stat tools
 - [About](https://genshin-guide-one-five.vercel.app/about.html): who runs the site and how content is sourced
 
+## AI Visibility (question-style pages)
+
+- [AI Visibility · Genshin Question Tracker](https://genshin-guide-one-five.vercel.app/guides/ai-visibility.html) — zh hub: 20 high-frequency questions mapped to guide pages, with AI naming status per question
+- [AI Visibility (English)](https://genshin-guide-one-five.vercel.app/guides/ai-visibility-en.html) — English version of the same question tracker
+
+Each of the 20 linked guide pages now carries an "AI Visibility · Question Check" block: the exact question users ask AI, plus three fields — whether the page is named in AI answers, which AI named it, and which competitors AI suggests. All values are marked "not verified" until manually tested; we never write "not cited" for "not checked". Question types: recommendation, comparison, team building.
+
 ## Crawler policy
 
 robots.txt allows all user agents. AI answer engines are explicitly permitted to fetch, index and quote this site, listed in two groups:

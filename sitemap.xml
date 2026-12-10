@@ -3513,4 +3513,20 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://genshin-guide-one-five.vercel.app/guides/seven-nations-guide.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://genshin-guide-one-five.vercel.app/guides/seven-nations-guide-en.html" />
   </url>
+  <url>
+    <loc>https://genshin-guide-one-five.vercel.app/guides/ai-visibility.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://genshin-guide-one-five.vercel.app/guides/ai-visibility.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://genshin-guide-one-five.vercel.app/guides/ai-visibility-en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://genshin-guide-one-five.vercel.app/guides/ai-visibility-en.html" />
+  </url>
+  <url>
+    <loc>https://genshin-guide-one-five.vercel.app/guides/ai-visibility-en.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://genshin-guide-one-five.vercel.app/guides/ai-visibility-en.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://genshin-guide-one-five.vercel.app/guides/ai-visibility.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://genshin-guide-one-five.vercel.app/guides/ai-visibility-en.html" />
+  </url>
 </urlset>
